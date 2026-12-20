@@ -1,4 +1,31 @@
-p{
-    color: #782bff;
+
+/* 1. フォントの定義 */
+/* フォントの読み込み定義 */
+
+
+/* 使用したい要素への適用 */
+body {
+     text-align: center;
+background-image: url(tomama.jpg);
+background-repeat: repeat;
 }
-body{background-image: url(tomama.jpg);}
+
+h1{
+
+   
+    color: #782bff;
+    font-size: 40px;
+    background-color: aliceblue;
+}
+p{
+    font-size: 20px;
+    background-color: aliceblue;
+}
+img{
+    justify-content: center;
+}
+a{
+   
+    background-color: aliceblue;
+}
+
