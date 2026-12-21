@@ -32,6 +32,11 @@ p{
     font-size: 20px;
     background-color: aliceblue;
 }
+img{
+ max-width: 100%;
+  height: auto;
+    background-color: aliceblue;
+}
 
 a{
    
