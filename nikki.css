@@ -14,14 +14,23 @@ body {
      text-align: center;
 background-color: darkorchid;
 }
-p{
+p{ border-radius: 10px;
+      width: fit-content; 
+       margin-inline: auto;     
     font-weight: bold;
     font-size: 20;
     color: #000000;
     background-color: aliceblue;
+  
 }
 img{
  max-width: 100%;
   height: auto;
     background-color: aliceblue;
+}
+a{
+  background-color: aliceblue;
+  border-radius: 10px;
+      width: fit-content; 
+       margin-inline: auto;     
 }
