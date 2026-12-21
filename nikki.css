@@ -1,0 +1,25 @@
+
+@media screen and (max-width: 959px) {
+  .row {
+    flex-direction: column;
+  }
+}
+@media screen and(max-width :559px) {
+   .row {
+    flex-direction: column;
+  }
+  
+}
+body {
+     text-align: center;
+background-color: darkorchid;
+}
+p{
+    font-weight: bold;
+    font-size: 20;
+    color: #000000;
+    background-color: aliceblue;
+}
+img{
+    background-color: aliceblue;
+}
