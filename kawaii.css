@@ -1,0 +1,36 @@
+@media screen and (max-width: 959px) {
+  .row {
+    flex-direction: column;
+  }
+}
+@media screen and(max-width :559px) {
+   .row {
+    flex-direction: column;
+  }
+  
+}
+body {
+     text-align: center;
+background-image: url(1b.jpg);
+background-repeat: repeat;
+}
+p{
+   border-radius: 10px;
+      width: fit-content; 
+       margin-inline: auto;     
+    font-size: 20px;
+    background-color: aliceblue;
+   
+}
+img{
+ max-width: 40%;
+  height: auto;
+    background-color: aliceblue;
+}
+a{
+  background-color: aliceblue;
+  border-radius: 10px;
+      width: fit-content; 
+       margin-inline: auto;     
+}
+
