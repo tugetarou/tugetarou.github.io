@@ -1,0 +1,47 @@
+@media screen and (max-width: 959px) {
+  .row {
+    flex-direction: column;
+  }
+}
+@media screen and(max-width :559px) {
+   .row {
+    flex-direction: column;
+  }
+  
+}
+body {
+     text-align: center;
+     background-image: url(HaHnJ1JasAACGzX.jpg);
+     background-repeat: repeat;
+ 
+
+}
+h1{ border-radius: 10px;
+      width: fit-content; 
+       margin-inline: auto;     
+    color: #ff0099;
+     background-color: aliceblue;
+    background-size:auto ;
+}
+p{border-radius: 10px;
+   margin-inline: auto; 
+   width: fit-content; 
+    font-weight: bold;
+    font-size: 20;
+    color: #000000;
+    background-color: aliceblue;
+ 
+
+    
+}
+img{
+ max-width: 60%;
+  height: auto;
+
+}
+a{
+  background-color: aliceblue;
+  border-radius: 10px;
+      width: fit-content; 
+       margin-inline: auto;     
+}
